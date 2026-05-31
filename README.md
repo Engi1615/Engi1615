@@ -75,13 +75,7 @@ A responsive personal portfolio built with HTML, CSS, JavaScript, Vanta.js, and 
 - Skills and project sections.
 - Contact form integration.
 - Responsive layout across desktop, tablet, and mobile.
-
-## GitHub Stats
-
-![Sajan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Engi1615&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Engi1615&layout=compact&theme=github_dark&hide_border=true)
-
+ 
 ## Open To
 
 Software Developer, MERN Stack Developer, Frontend Developer, Backend Developer, and Full-Stack Developer internship or entry-level opportunities.
