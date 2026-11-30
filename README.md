@@ -1,4 +1,4 @@
-# Hi, I'm Sajan Kumar Mandal
+# Hi, I'm Sajan Mandal
 
 MERN Stack Developer focused on building responsive, scalable, and user-friendly web applications with React.js, Node.js, Express.js, MongoDB, JavaScript, Python, and SQL.
 
